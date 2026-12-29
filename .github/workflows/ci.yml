@@ -67,7 +67,7 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      - uses: SimBienvenueHoulBoumi/repogarde@b23ac03e4ca297fe5f1d3b00f42485f08bf577bf # v4.19.3
+      - uses: SimBienvenueHoulBoumi/repogarde@5f0554092e4078a692fe363d84699cc27f669ca0 # v4.21.1
         with:
           strict: true
           checks: commits branch secrets
